@@ -5,47 +5,73 @@
     <img src="https://raw.githubusercontent.com/OmarDavidd/OmarDavidd/main/assets/banner-dark.svg" alt="o.davo_ — backend .net · mobile flutter" width="100%" />
   </picture>
 
-  <p><a href="https://www.linkedin.com/in/omar-david-garcia-ventura-31a677312/"><img src="https://img.shields.io/badge/LinkedIn-Omar%20David-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a></p>
+  <p>
+    <a href="https://odavo.dev"><img src="https://img.shields.io/badge/Portafolio-odavo.dev-94D294?style=flat-square" alt="Portafolio" /></a>
+    <a href="mailto:hola@odavo.dev"><img src="https://img.shields.io/badge/Correo-Escribirme-94D294?style=flat-square" alt="Correo" /></a>
+    <a href="https://www.linkedin.com/in/omar-david-garcia-ventura-31a677312/"><img src="https://img.shields.io/badge/LinkedIn-Omar%20David-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  </p>
 </div>
 
 ## 👋 Sobre mí
 
-Estudiante de Licenciatura en Informática en **Novauniversitas** (egreso en 2027). Construyo **APIs en .NET** y **apps móviles en Flutter**, y también trabajo en frontend con React y Vue.
+Soy Omar García. Estudio la Licenciatura en Informática en **NovaUniversitas** y me enfoco en el backend. Desarrollo **APIs en .NET** y **apps móviles en Flutter**, y también trabajo con React.
 
-Me interesa la arquitectura de software: código que se entienda, se pruebe y se pueda mantener.
+**Busco prácticas profesionales.**
 
 ## 🚀 Proyectos destacados
 
-### 🎓 Wizer · [Backend](https://github.com/Wizer-App/wizer-backend) · [Frontend](https://github.com/Wizer-App/wizer-frontend)
-Plataforma escolar tipo aula virtual para gestionar clases, actividades y materiales. Principal contribuidor del backend y del frontend.
-<br/>`.NET` `C#` `React` `TypeScript`
+### 🎮 [Autelia](https://github.com/OmarDavidd/autelia) · [Jugar ahora](https://autelia.odavo.dev)
+Juego de disparos en 2D que corre en el navegador. Proyecto individual.
+- **Todos contra todos** de 2 a 8 jugadores: entras con un enlace y los lugares libres los ocupan bots.
+- **Incursión** para jugar en solitario, con un jefe cada cinco rondas.
+- Servidor de salas propio con WebSockets.
 
-### 🛡️ HeraGuard · [Backend](https://github.com/HeraGuard/heraguard-backend/tree/dev) · [Mobile](https://github.com/HeraGuard/heraguard-frontend/tree/dev)
-App de cuidado para adultos mayores: recordatorios, medicamentos, citas y comunicación entre paciente, cuidador y doctor. Desarrollo en backend y mobile en equipo.
-<br/>`.NET` `C#` `Flutter` `Dart`
+`Godot 4` `GDScript` `WebSockets` `Vercel`
+
+### 🔔 [Kairia](https://github.com/OmarDavidd/kairia) · [Descargar](https://github.com/OmarDavidd/kairia/releases/latest)
+App de Android, no oficial, que avisa de las entregas del aula virtual. Proyecto individual.
+- Ordena las entregas por urgencia y muestra las instrucciones dentro de la app.
+- Envía recordatorios 48, 24 y 3 horas antes.
+- Revisa las tareas en segundo plano.
+
+`Flutter` `Dart` `WorkManager`
 
 ### 📚 [Atiora](https://github.com/OmarDavidd/atiora)
-App móvil para registrar lecturas, hábitos y notas, con estadísticas personales. Proyecto individual de principio a fin.
-<br/>`Flutter` `Dart`
+App móvil para registrar lecturas y notas. Proyecto individual, en mejora.
+- Biblioteca con el avance de cada libro y estadísticas del mes.
+- Funciona sin internet y sincroniza al volver la conexión.
 
-### 🎮 [Autelia](https://github.com/OmarDavidd/autelia) · [Jugar ahora](https://autelia.omard.space)
-Juego de supervivencia por oleadas en 2D. Se juega directo en el navegador.
-<br/>`Godot 4` `GDScript` `Web export` `Vercel`
+`Flutter` `Dart` `BLoC` `Hive` `Supabase`
+
+### 🎓 [Wizer](https://github.com/OmarDavidd/wizer) · En desarrollo
+Plataforma para clases semipresenciales, con chat, equipos, tareas y archivos en un solo lugar.
+- Chat en tiempo real, general y por equipo.
+- Pizarra colaborativa con cursores en vivo.
+
+`.NET` `C#` `SignalR` `PostgreSQL` `React` `TypeScript`
+
+### 🛡️ HeraGuard
+App para cuidar a adultos mayores, desarrollada en equipo. Trabajé en el backend y en la app.
+- Acceso, medicinas, recetas y relación entre pacientes y cuidadores.
+- Recordatorios que se repiten si nadie confirma la toma y después avisan a quien cuida.
+- Botón de ayuda con alerta inmediata al teléfono.
+
+`.NET` `C#` `PostgreSQL` `Hangfire` `Firebase` `Flutter`
 
 ## 🛠️ Stack
 
 <table align="center">
   <tr>
     <td align="center"><b>Backend</b></td>
-    <td><img src="https://skillicons.dev/icons?i=dotnet,cs,nodejs,express,ts" alt=".NET, C#, Node.js, Express, TypeScript" /></td>
+    <td><img src="https://skillicons.dev/icons?i=dotnet,cs,java,spring,nodejs,express" alt=".NET, C#, Java, Spring Boot, Node.js, Express" /></td>
   </tr>
   <tr>
     <td align="center"><b>Mobile y frontend</b></td>
-    <td><img src="https://skillicons.dev/icons?i=flutter,dart,react,vue,astro" alt="Flutter, Dart, React, Vue, Astro" /></td>
+    <td><img src="https://skillicons.dev/icons?i=flutter,dart,react,ts,vue,astro" alt="Flutter, Dart, React, TypeScript, Vue, Astro" /></td>
   </tr>
   <tr>
     <td align="center"><b>Datos</b></td>
-    <td><img src="https://skillicons.dev/icons?i=postgres,supabase" alt="PostgreSQL, Supabase" /></td>
+    <td><img src="https://skillicons.dev/icons?i=postgres,supabase,firebase" alt="PostgreSQL, Supabase, Firebase" /></td>
   </tr>
   <tr>
     <td align="center"><b>Herramientas</b></td>
