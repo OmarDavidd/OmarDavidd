@@ -44,11 +44,11 @@ App móvil para registrar lecturas y notas. Proyecto individual, en mejora.
 `Flutter` `Dart` `BLoC` `Hive` `Supabase`
 
 ### 🎓 [Wizer](https://github.com/OmarDavidd/wizer) · En desarrollo
-Plataforma para clases semipresenciales, con chat, equipos, tareas y archivos en un solo lugar.
-- Chat en tiempo real, general y por equipo.
-- Pizarra colaborativa con cursores en vivo.
+Plataforma para reunir en un solo lugar las clases semipresenciales, sus equipos y sus tareas.
+- **Listo:** registro con correo verificado, acceso con Google, recuperación de contraseña e invitaciones para docentes.
+- **Sigue:** clases, equipos y chat.
 
-`.NET` `C#` `SignalR` `PostgreSQL` `React` `TypeScript`
+`.NET` `C#` `PostgreSQL` `React` `TypeScript`
 
 ### 🛡️ HeraGuard
 App para cuidar a adultos mayores, desarrollada en equipo. Trabajé en el backend y en la app.
